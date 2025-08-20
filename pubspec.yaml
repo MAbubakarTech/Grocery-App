@@ -1,0 +1,87 @@
+name: groceryapp
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  fl_country_code_picker: ^0.1.9+1
+  flutter_rating_bar: ^4.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/img/app_logo.png
+    - assets/img/Welcome.png
+    - assets/img/logo_app.png
+    - assets/img/sign_in_top.png
+    - assets/img/sign_in_btm.png
+    - assets/img/fb_logo.png
+    - assets/img/google_logo.png
+    - assets/img/back.png
+    - assets/img/bottom_bg.png
+    - assets/img/next.png
+    - assets/img/select_location.png
+    - assets/img/color_logo.png
+    - assets/img/Store_tab.png
+    - assets/img/explore_tab.png
+    - assets/img/cart_tab.png
+    - assets/img/fav_tab.png
+    - assets/img/account_tab.png
+    - assets/img/location.png
+    - assets/img/search.png
+    - assets/img/banner_top.png
+    - assets/img/banana.png
+    - assets/img/bell_pepper_red.png
+    - assets/img/ginger.png
+    - assets/img/pulses.png
+    - assets/img/rice.png
+    - assets/img/beef_bone.png
+    - assets/img/broiler_chicken.png
+    - assets/img/apple.png
+    - assets/img/add.png
+    - assets/img/share_icon.png
+    - assets/img/subtract.png
+    - assets/img/add_green.png
+    - assets/img/details_open.png
+    - assets/img/fresh_fruits.png
+    - assets/img/cooking_oil.png
+    - assets/img/meat_fish.png
+    - assets/img/bakery_snacks.png
+    - assets/img/dairy_eggs.png
+    - assets/img/beverages.png
+    - assets/img/filter_ic.png
+    - assets/img/diet_coke.png
+    - assets/img/sprite_can.png
+    - assets/img/juice_apple_grapes.png
+    - assets/img/orange_juice.png
+    - assets/img/coca_cola_can.png
+    - assets/img/pepsi_can.png
+    - assets/img/egg_chicken_red.png
+    - assets/img/egg_chicken_white.png
+    - assets/img/egg_pasta.png
+    - assets/img/egg_noodles.png
+    - assets/img/mayonnais.png
+    - assets/img/egg_noodles_new.png
+    - assets/img/t_cross.png
+
+    
+    
+    
+
+
+    
+
+    
+
